@@ -1,0 +1,6 @@
+{
+  "name": "CyberTriage – Digital Forensic Investigation Tool",
+  "description": "Investigator-friendly digital forensic triage platform for immutable evidence ingestion, SHA-256 integrity hashing, automated artifact analysis, IOC detection, explainable threat prioritization, and structured PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
